@@ -1,0 +1,13 @@
+/* Estilos personalizados para Streamlit */
+.stButton > button {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.stAlert {
+    border-radius: 8px;
+}
+
+.css-1d391kg {
+    padding: 1rem;
+}

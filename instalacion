@@ -1,0 +1,34 @@
+sst-peru/
+├── app.py
+├── requirements.txt
+├── config.py
+├── .env
+├── database/
+│   ├── __pycache__/
+│   └── supabase_client.py
+├── modules/
+│   ├── __pycache__/
+│   ├── auth.py
+│   ├── dashboard.py
+│   ├── gestion_riesgos.py
+│   ├── inspecciones.py
+│   ├── capacitacion.py
+│   ├── incidentes.py
+│   ├── epp.py
+│   ├── documentos.py
+│   └── reportes.py
+├── utils/
+│   ├── __init__.py
+│   ├── helpers.py
+│   └── file_handlers.py
+└── assets/
+    └── style.css
+
+
+python -m venv venv
+py -3.10 -m venv venv
+.\venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt
+
+streamlit run app.py
